@@ -9,3 +9,5 @@ Con el proyecto creado, el siguiente paso es crear un diagrama de bloques y aña
 ![](https://github.com/ivanjaraiz/SoC/blob/master/imagenes/Automation_run_block.PNG)
 
 El siguiente paso es añadir un bloque de procesamiento Microblaze y configurarlo para una mínima area. 
+
+![](https://github.com/ivanjaraiz/SoC/blob/master/imagenes/re-customize%20IP.PNG)
