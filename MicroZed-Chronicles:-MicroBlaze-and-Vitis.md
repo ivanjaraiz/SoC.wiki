@@ -27,3 +27,5 @@ Podemos entonces correr la conexión automática, la cual creará un sistema bas
 La última etata es crear el wrapper HDL, generar el bitstream y exportar el XSA. 
 
 ![](https://github.com/ivanjaraiz/SoC/blob/master/imagenes/Diagram.PNG)
+
+## VITIS PLATFORM
