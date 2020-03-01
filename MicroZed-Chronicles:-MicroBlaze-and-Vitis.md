@@ -1,0 +1,9 @@
+Hemos visto muchos proyectos de como usar Vitis para embebidos y flujos de aceleración en nuestros diseños cuando estamos usando dispositivos Zynq y ZynqMPSoC.
+
+Otro aspecto interesante de Vitis es la habilidad de crear una plataforma de solución, la cual incluye diferentes elementos de procesamiento en PS y PL. 
+
+Vamos a ver como usar el flujo de Vitis embebido para desarrollo de plataformas en el Zynq donde se usa Cortex A9 en la PS y un Microblaze en la PL. Nuestra tarjeta tendrá la Microzed 7020. 
+
+Con el proyecto creado, el siguiente paso es crear un diagrama de bloques y añadir el Zynq Processing system. Una vez el processing system has sido añadido, corremos la automatización de bloque para configurar el Zynq PS for esta implementación de MicroZed. 
+
+
