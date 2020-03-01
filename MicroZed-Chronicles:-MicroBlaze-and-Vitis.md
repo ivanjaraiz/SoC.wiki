@@ -21,3 +21,8 @@ Con el Microblaze añadido, el siguiente paso es configurar el ZynqA9. Es tiene 
 ![](https://github.com/ivanjaraiz/SoC/blob/master/imagenes/re-customize%20IP3.PNG)
 
 ![](https://github.com/ivanjaraiz/SoC/blob/master/imagenes/re-customize%20IP4.PNG)
+
+Podemos entonces correr la conexión automática, la cual creará un sistema basado en microblaze y conectar a la Zynq PS. Como conectamos el puerto Microblaze Peripheral AXI a el puerto GP Slave en la Zynq PS, el Microblaze puede acceder a bastantes de periféricos y memorias que están disponbles en la ZynqPS. 
+
+La última etata es crear el wrapper HDL, generar el bitstream y exportar el XSA. 
+
