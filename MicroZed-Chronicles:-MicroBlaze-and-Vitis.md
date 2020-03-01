@@ -29,3 +29,7 @@ La última etata es crear el wrapper HDL, generar el bitstream y exportar el XSA
 ![](https://github.com/ivanjaraiz/SoC/blob/master/imagenes/Diagram.PNG)
 
 ## VITIS PLATFORM
+Una vez lanzado Vitis, la primera cosa que queremos hacer es crear una aplicación de proyecto. Esto también creará un nuevo sistema de proyecto. Esto es un proyecto de sistema que añadirá dominios. 
+
+Primero dominio se creará una plataforma automática cuando el proyecto de aplicación se crea. 
+
