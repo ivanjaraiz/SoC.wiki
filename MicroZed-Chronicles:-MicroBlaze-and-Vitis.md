@@ -6,4 +6,5 @@ Vamos a ver como usar el flujo de Vitis embebido para desarrollo de plataformas 
 
 Con el proyecto creado, el siguiente paso es crear un diagrama de bloques y añadir el Zynq Processing system. Una vez el processing system has sido añadido, corremos la automatización de bloque para configurar el Zynq PS for esta implementación de MicroZed. 
 
+![](https://github.com/ivanjaraiz/SoC/blob/master/imagenes/Automation_run_block.PNG)
 
