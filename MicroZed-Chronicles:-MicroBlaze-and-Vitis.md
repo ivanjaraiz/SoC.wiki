@@ -13,3 +13,5 @@ El siguiente paso es añadir un bloque de procesamiento Microblaze y configurarl
 ![](https://github.com/ivanjaraiz/SoC/blob/master/imagenes/re-customize%20IP.PNG)
 
 ![](https://github.com/ivanjaraiz/SoC/blob/master/imagenes/re-customize%20IP2.PNG)
+
+![](https://github.com/ivanjaraiz/SoC/blob/master/imagenes/Automation_run_block2.PNG)
