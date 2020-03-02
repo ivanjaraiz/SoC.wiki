@@ -47,3 +47,6 @@ Para habilitar y añadir la aplicación Microblaze, necesitamos añadir un nuevo
 Pulsar enter en el nombre para el dominio y seleccionar el procesador Microblaze. 
 
 ![](https://github.com/ivanjaraiz/SoC/blob/master/imagenes/domainFSBL.PNG)
+
+Una vez se ha completado, verás dentro de la plataforma dos dominios, uno para la Zynq A9 y otro para la MicroBlaze.
+
