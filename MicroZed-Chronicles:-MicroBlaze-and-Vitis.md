@@ -45,3 +45,5 @@ Esto abrirá una nueva aplicación de proyecto y un long poryecto de sistema con
 Para habilitar y añadir la aplicación Microblaze, necesitamos añadir un nuevo diminio a la platarforma. Abrir la plataforma.spr project file y hacer click en + para añadir un nuevo dominio. 
 
 Pulsar enter en el nombre para el dominio y seleccionar el procesador Microblaze. 
+
+![](https://github.com/ivanjaraiz/SoC/blob/master/imagenes/domainFSBL.PNG)
