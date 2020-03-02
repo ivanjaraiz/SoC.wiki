@@ -61,3 +61,5 @@ Para crear la segunda aplicación para Microblaze, seleccionar el proyecto se si
 Esto abrirá una ventana de proyecto de aplicación. Introducimos el nombre del proyecto, el nombre del proyecto de sistema debería se completado automático. 
 
 ![](https://github.com/ivanjaraiz/SoC/blob/master/imagenes/zynq_mb_system2.PNG)
+
+Cuanto prompted para seleccionar el dominio, elegimos microblaze dominio que será sencillamente creado y otra vez seleccionar hello wold example
