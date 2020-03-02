@@ -33,3 +33,4 @@ Una vez lanzado Vitis, la primera cosa que queremos hacer es crear una aplicaci�
 
 Primero dominio se creará una plataforma automática cuando el proyecto de aplicación se crea. 
 
+![](https://github.com/ivanjaraiz/SoC/blob/master/imagenes/newAppProyect.PNG)
