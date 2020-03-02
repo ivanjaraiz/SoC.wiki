@@ -55,3 +55,5 @@ Una vez se ha completado, verás dentro de la plataforma dos dominios, uno para 
 Podemos ahora reconstruir la plataforma. Esto compilará el BSP y el FSBL como se necesita. 
 
 Para crear la segunda aplicación para Microblaze, seleccionar el proyecto se sistema y pulsar botón derecho para añadir el proyecto de aplicación. 
+
+![](https://github.com/ivanjaraiz/SoC/blob/master/imagenes/bsp_fsbl.PNG)
