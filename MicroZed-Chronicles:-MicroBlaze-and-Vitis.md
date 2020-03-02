@@ -65,3 +65,5 @@ Esto abrirá una ventana de proyecto de aplicación. Introducimos el nombre del 
 Cuanto prompted para seleccionar el dominio, elegimos microblaze dominio que será sencillamente creado y otra vez seleccionar hello wold example
 
 ![](https://github.com/ivanjaraiz/SoC/blob/master/imagenes/mb_pl.PNG)
+
+El resultado de las dos aplicaciones de proyecto están debajo del proyecto de sistema. 
