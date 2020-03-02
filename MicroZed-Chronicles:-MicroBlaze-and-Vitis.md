@@ -34,3 +34,5 @@ Una vez lanzado Vitis, la primera cosa que queremos hacer es crear una aplicaci�
 Primero dominio se creará una plataforma automática cuando el proyecto de aplicación se crea. 
 
 ![](https://github.com/ivanjaraiz/SoC/blob/master/imagenes/newAppProyect.PNG)
+
+Añadir en la plataforma sencillamente creada usando vivado, click en el botón +, y point el dialog para exportar XSA. Entonces promted para seleccionar el procesador para el dominio, seleccionar el cortex A9. 
