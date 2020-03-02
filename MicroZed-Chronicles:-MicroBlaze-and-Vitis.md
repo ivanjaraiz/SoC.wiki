@@ -68,3 +68,7 @@ Cuanto prompted para seleccionar el dominio, elegimos microblaze dominio que ser
 
 El resultado de las dos aplicaciones de proyecto están debajo del proyecto de sistema. 
 ![](https://github.com/ivanjaraiz/SoC/blob/master/imagenes/mb_zynq_apps.PNG)
+
+Modificar la aplicación hello world en ambos proyectos y reflejar en ambos procesos desde donde viene el mensaje. 
+
+
