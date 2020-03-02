@@ -38,3 +38,10 @@ Primero dominio se creará una plataforma automática cuando el proyecto de apli
 Añadir en la plataforma sencillamente creada usando vivado, click en el botón +, y point el dialog para exportar XSA. Entonces promted para seleccionar el procesador para el dominio, seleccionar el cortex A9. 
 
 ![](https://github.com/ivanjaraiz/SoC/blob/master/imagenes/newAppProyect2.PNG)
+
+Permitir el dialog a través para crear Hello Owrld example apuntando a cortex A9 core 0. 
+Esto abrirá una nueva aplicación de proyecto y un long poryecto de sistema con la plataforma. Debajo de la plataforma se verá el dominio Zynq que actualmente existe con el FSBL. 
+
+Para habilitar y añadir la aplicación Microblaze, necesitamos añadir un nuevo diminio a la platarforma. Abrir la plataforma.spr project file y hacer click en + para añadir un nuevo dominio. 
+
+Pulsar enter en el nombre para el dominio y seleccionar el procesador Microblaze. 
