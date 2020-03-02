@@ -50,3 +50,4 @@ Pulsar enter en el nombre para el dominio y seleccionar el procesador Microblaze
 
 Una vez se ha completado, verás dentro de la plataforma dos dominios, uno para la Zynq A9 y otro para la MicroBlaze.
 
+![](https://github.com/ivanjaraiz/SoC/blob/master/imagenes/zynq_mb_system.PNG)
